@@ -1,0 +1,20 @@
+{
+  "name": "ome_zarr_models",
+  "package": "ome-zarr-models",
+  "version": "1.0.0",
+  "title": "مكتبة ome_zarr_models للغة APL",
+  "description": "مكتبة ome_zarr_models للغة APL. كلمات عربية للغة APL تلف حزمة ome_zarr_models.",
+  "entry": "ome_zarr_models_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ome-zarr-models"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ome_zarr_models"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ome_zarr_models"
+}
