@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة ome_zarr_models للغة APL
 
 مكتبة ome_zarr_models للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ome_zarr_models`.
